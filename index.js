@@ -10,7 +10,7 @@ const Booking = require('./schema/booking');
 const User = require('./schema/user');
 
 const app = express();
-const port = 3500;
+const port = process.env.PORT || 3500;
 
 app.use(express.json());
 app.use(cors());
