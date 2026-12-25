@@ -48,7 +48,7 @@
     </footer>
 
     <script>
-        const API_URL = 'http://localhost:3500/api';
+        const API_URL = '/api';
 
         async function loadRooms() {
             try {
@@ -63,7 +63,7 @@
                 }
 
                 rooms.forEach(room => {
-                    const imgSrc = room.image ? `http://localhost:3500/uploads/${room.image}` : 'images/room1.jpg';
+                    const imgSrc = room.image ? `/uploads/${room.image}` : 'images/room1.jpg';
                     const amenitiesHtml = room.amenities ? `<p class="room-amenities">✨ ${room.amenities}</p>` : '';
                     const bookingUrl = `booking.html?roomNumber=${encodeURIComponent(room.roomNumber)}&category=${encodeURIComponent(room.category)}&price=${room.price}&image=${encodeURIComponent(room.image || '')}&amenities=${encodeURIComponent(room.amenities || '')}`;
 
