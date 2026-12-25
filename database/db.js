@@ -1,6 +1,6 @@
-const mongoose = require('mongoose')
-const URI = 'mongodb+srv://lakshya11rathour_db_user:princerathour7451884542@cluster0.k0beoz8.mongodb.net/hotelapp'
+const mongoose = require('mongoose');
+const URI = process.env.MONGO_URI;
 
-mongoose.connect(URI).then(()=>{
-    console.log('database connected')
-});
+mongoose.connect(URI)
+  .then(() => console.log('database connected'))
+  .catch((err) => console.error('database connection error:', err));
