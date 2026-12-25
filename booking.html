@@ -130,7 +130,7 @@
             document.getElementById('roomAmenities').textContent = `✨ ${amenities}`;
         }
         if (image) {
-            document.getElementById('roomImg').src = image.startsWith('http') ? image : `http://localhost:3500/uploads/${image}`;
+            document.getElementById('roomImg').src = image.startsWith('http') ? image : `/uploads/${image}`;
         }
 
         // Setup dates (Today & Tomorrow)
